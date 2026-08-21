@@ -20,7 +20,7 @@ O projeto permite criar múltiplos chats, enviar mensagens em tempo real e visua
 ## Configuração do Projeto
 1. Clone o repositório:
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/victor-marquesp/hello_world_2.git
 cd hello_world_2
 ````
 
@@ -37,7 +37,7 @@ rails db:create
 rails db:migrate
 ```
 
-4. Instale pacotes JavaScript:
+4. Instale os pacotes JavaScript:
 
 ```bash
 npm install
